@@ -17,6 +17,7 @@ Open to new grad software engineering roles for 2027.
 | [Deep Field](https://github.com/Ahassini04/school-organizer) | Semester planner with a calendar, kanban board and grade projection that works offline | Next.js, TypeScript, IndexedDB, Playwright |
 | [Lock In](https://github.com/Ahassini04/therefore-lsat) | Daily LSAT practice with drills, stats and a timed test simulator | React, TypeScript, Vite, Vitest |
 | [Movie Scene Replacer](https://github.com/MaazGhazi/ummah) | AI pipeline that detects inappropriate film scenes and replaces them while keeping the plot. Won the Open Innovation track at UmmahHacks | Python, Flask, GPT-4o, Veo 3.1, Next.js |
+| [Steam Waiter](https://github.com/Ahassini04/steam-waiter) | Steam game recommender that builds a graph of what similar players love, then filters it with a decision tree | Python, Steam Web API, Beautiful Soup, Tkinter |
 | [MSA Square Parser](https://github.com/Ahassini04/uoftmsa-square-parser) | Turns Square CSV exports into signup tables for the UofT MSA's Ramadan programs | JavaScript |
 
 ## Find me
